@@ -1,4 +1,24 @@
-# Azure Recon Toolkit
+# AI Red Team Course
+
+A hands-on collection of tools and techniques for Azure and Office 365 security assessments. Each objective is a folder with its own toolset, built from real-world pentesting needs.
+
+## Repository Structure
+
+```
+AI-RedTeam-Course/
+├── README.md
+├── LICENSE
+├── objective-1/          ← Azure & O365 Recon Toolkit
+│   ├── azure_web_enum.py
+│   ├── o365_email_validator.py
+│   ├── username_generator.py
+│   └── requirements.txt
+└── objective-2/          ← (coming soon)
+```
+
+---
+
+# Objective 1: Azure & O365 Reconnaissance
 
 A set of three Python tools that work together for Azure and Office 365 reconnaissance during **authorized** security assessments. Built from real-world pentesting needs — not theoretical, not over-engineered. Just tools that work.
 
@@ -30,8 +50,8 @@ Target ──>  azure_web_enum.py      ──>  Credentials, Azure Resources, Ad
 You need **Python 3.7+** and the `requests` library. That's it.
 
 ```bash
-git clone https://github.com/cyberguy-il/azure-recon-toolkit.git
-cd azure-recon-toolkit
+git clone https://github.com/cyberguy-il/AI-RedTeam-Course.git
+cd AI-RedTeam-Course/objective-1
 pip install -r requirements.txt
 ```
 
